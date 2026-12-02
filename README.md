@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/12OneFactorialAddedToTwentyFactorial` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppOneFactorialAddedToTwentyFactorial`](https://github.com/YuZhangWang/CppOneFactorialAddedToTwentyFactorial) |
-| 配套博客 | [One Factorial Added To Twenty Factorial](https://yuzhang.wang/project-cpp-one-factorial-added-to-twenty-factorial/) |
+| 配套博客 | [One Factorial Added To Twenty Factorial](https://yuzhang.wang/222-cpp-one-factorial-added-to-twenty-factorial/) |
 
 ## 目录结构
 
@@ -128,7 +128,7 @@ int main()
 
 ## 相关文章
 
-- 博客文章：[One Factorial Added To Twenty Factorial](https://yuzhang.wang/project-cpp-one-factorial-added-to-twenty-factorial/)
+- 博客文章：[One Factorial Added To Twenty Factorial](https://yuzhang.wang/222-cpp-one-factorial-added-to-twenty-factorial/)
 - GitHub 仓库：[CppOneFactorialAddedToTwentyFactorial](https://github.com/YuZhangWang/CppOneFactorialAddedToTwentyFactorial)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
